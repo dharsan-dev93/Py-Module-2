@@ -24,9 +24,9 @@ Decimal number: 16
 Binary representation: 0b10000
 ```
 
-![Program screenshot](images/binary_conversion_program.png)
+<img width="1200" height="760" alt="binary_conversion_program" src="https://github.com/user-attachments/assets/f1f7d4d5-ad56-458a-9e9d-9001c77d453c" />
+<img width="1200" height="760" alt="binary_conversion_output" src="https://github.com/user-attachments/assets/8da96455-5dc5-4ad4-9cef-b896e2bf09fd" />
 
-![Output screenshot](images/binary_conversion_output.png)
 
 ## Result
 Thus, the given decimal number was successfully converted into binary using Python's built-in `bin()` function.
