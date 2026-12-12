@@ -1,19 +1,39 @@
 # Functions in Python: Modulo Calculator
 
 ## 🎯 Aim
-To write a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator.
+To define a Python function that accepts two integers and returns their remainder using the modulo (`%`) operator.
 
 ## 🧠 Algorithm
-1. Define a function called `result` that takes two arguments `a` and `b`.
-2. Inside the function, compute the modulo using `a % b`.
-3. Print the result of the modulo operation.
-4. Get two integer inputs from the user.
-5. Call the `result` function with the user-provided values.
+1. Define a function named `result` with two parameters, `a` and `b`.
+2. Return `a % b` from the function.
+3. Read two integer values from the user.
+4. Check that the second number is not zero.
+5. Call the function and display the remainder. If the second number is zero, display an error message.
 
 ## 🧾 Program
+```python
+def result(a, b):
+    return a % b
 
-Add code Here
+num1 = int(input("Enter the first number: "))
+num2 = int(input("Enter the second number: "))
+
+if num2 != 0:
+    print("Remainder:", result(num1, num2))
+else:
+    print("Modulo by zero is not allowed.")
+```
 
 ## Output
+```text
+Enter the first number: 21
+Enter the second number: 5
+Remainder: 1
+```
+
+![Program screenshot](images/modulo_calculator_program.png)
+
+![Output screenshot](images/modulo_calculator_output.png)
 
 ## Result
+Thus, the modulo calculator was successfully implemented using a user-defined Python function.
