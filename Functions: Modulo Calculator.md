@@ -31,9 +31,11 @@ Enter the second number: 5
 Remainder: 1
 ```
 
-![Program screenshot](images/modulo_calculator_program.png)
+## Program Screenshot
+![Modulo calculator program](Images/modulo_calculator_program.png)
 
-![Output screenshot](images/modulo_calculator_output.png)
+## Output Screenshot
+![Modulo calculator output](Images/modulo_calculator_output.png)
 
 ## Result
 Thus, the modulo calculator was successfully implemented using a user-defined Python function.
