@@ -33,9 +33,11 @@ Enter a number: 121
 121 is a palindrome number.
 ```
 
-![Program screenshot](images/palindrome_checker_program.png)
+## Program Screenshot
+![Palindrome checker program](Images/palindrome_checker_program.png)
 
-![Output screenshot](images/palindrome_checker_output.png)
+## Output Screenshot
+![Palindrome checker output](Images/palindrome_checker_output.png)
 
 ## Result
 Thus, the given number was successfully checked for a palindrome using a `while` loop.
