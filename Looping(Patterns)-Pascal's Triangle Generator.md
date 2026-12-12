@@ -27,16 +27,18 @@ for i in range(rows):
 ## Output
 ```text
 Enter the number of rows: 5
-     1   
-    1   1   
-   1   2   1   
-  1   3   3   1   
- 1   4   6   4   1
+     1
+    1 1
+   1 2 1
+  1 3 3 1
+ 1 4 6 4 1
 ```
 
-![Program screenshot](images/pascals_triangle_program.png)
+## Program Screenshot
+![Pascal's triangle program](Images/pascals_triangle_program.png)
 
-![Output screenshot](images/pascals_triangle_output.png)
+## Output Screenshot
+![Pascal's triangle output](Images/pascals_triangle_output.png)
 
 ## Result
 Thus, Pascal's Triangle was successfully generated using nested loops in Python.
