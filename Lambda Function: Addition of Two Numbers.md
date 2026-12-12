@@ -26,9 +26,11 @@ Enter the second number: 8
 Sum: 20
 ```
 
-![Program screenshot](images/lambda_addition_program.png)
+## Program Screenshot
+![Lambda addition program](Images/lambda_addition_program.png)
 
-![Output screenshot](images/lambda_addition_output.png)
+## Output Screenshot
+![Lambda addition output](Images/lambda_addition_output.png)
 
 ## Result
 Thus, two numbers were successfully added using a Python lambda function.
