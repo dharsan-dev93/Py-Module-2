@@ -15,6 +15,7 @@ def result(a, b): print(a % b)
 
 x = int(input()) y = int(input()) result(x, y)
 ## Output
+<img width="290" height="226" alt="7" src="https://github.com/user-attachments/assets/0eacb871-9fe9-467c-b6b9-e484a6d970bd" />
 
 
 ## Output Screenshot
