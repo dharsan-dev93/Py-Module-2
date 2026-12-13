@@ -13,6 +13,7 @@ To write a Python program to convert the number **16** into its binary represent
 a = 16 result = bin(a) print(result)
 
 ## Output
+<img width="181" height="130" alt="6" src="https://github.com/user-attachments/assets/56eef759-4d36-4410-9678-54c4b9de8ebc" />
 
 
 ## Result
