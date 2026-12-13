@@ -10,27 +10,11 @@ To create a lambda function that accepts two numbers and returns their sum.
 4. Display the sum.
 
 ## 🧾 Program
-```python
-num1 = int(input("Enter the first number: "))
-num2 = int(input("Enter the second number: "))
+a = int(input()) b = int(input())
 
-add = lambda a, b: a + b
-
-print("Sum:", add(num1, num2))
-```
+f = lambda a, b: a + b print(f(a, b))``
 
 ## Output
-```text
-Enter the first number: 12
-Enter the second number: 8
-Sum: 20
-```
-
-## Program Screenshot
-![Lambda addition program](Images/lambda_addition_program.png)
-
-## Output Screenshot
-![Lambda addition output](Images/lambda_addition_output.png)
 
 ## Result
 Thus, two numbers were successfully added using a Python lambda function.
