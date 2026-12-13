@@ -12,33 +12,12 @@ To generate Pascal's Triangle using nested `for` loops, with the number of rows 
 6. Move to the next line after printing each row.
 
 ## 🧾 Program
-```python
-rows = int(input("Enter the number of rows: "))
+import math
 
-for i in range(rows):
-    number = 1
-    print(" " * (rows - i), end="")
-    for j in range(i + 1):
-        print(number, end="   ")
-        number = number * (i - j) // (j + 1)
-    print()
-```
+n = int(input())
 
+for i in range(n): print(" " * (n - i - 1), end="") for j in range(i + 1): val = math.factorial(i) // (math.factorial(j) * math.factorial(i - j)) print(val, end=" ") print()
 ## Output
-```text
-Enter the number of rows: 5
-     1
-    1 1
-   1 2 1
-  1 3 3 1
- 1 4 6 4 1
-```
-
-## Program Screenshot
-![Pascal's triangle program](Images/pascals_triangle_program.png)
-
-## Output Screenshot
-![Pascal's triangle output](Images/pascals_triangle_output.png)
 
 ## Result
 Thus, Pascal's Triangle was successfully generated using nested loops in Python.
