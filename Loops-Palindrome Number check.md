@@ -17,6 +17,7 @@ while temp > 0: rev = (10 * rev) + temp % 10 temp = temp // 10
 
 if rev == num: print("Palindrome") else: print("Not a palindrome")
 ## Output
+<img width="468" height="357" alt="10" src="https://github.com/user-attachments/assets/e0a8c20a-55a9-4c2d-9c21-921dd6d24e58" />
 
 ## Result
 Thus, the given number was successfully checked for a palindrome using a `while` loop.
