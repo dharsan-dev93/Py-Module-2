@@ -18,6 +18,7 @@ n = int(input())
 
 for i in range(n): print(" " * (n - i - 1), end="") for j in range(i + 1): val = math.factorial(i) // (math.factorial(j) * math.factorial(i - j)) print(val, end=" ") print()
 ## Output
+<img width="831" height="407" alt="9" src="https://github.com/user-attachments/assets/e4acc2e4-9e86-47c7-8711-b49d16a68086" />
 
 ## Result
 Thus, Pascal's Triangle was successfully generated using nested loops in Python.
