@@ -11,31 +11,14 @@ To define a Python function that accepts two integers and returns their remainde
 5. Call the function and display the remainder. If the second number is zero, display an error message.
 
 ## 🧾 Program
-```python
-def result(a, b):
-    return a % b
+def result(a, b): print(a % b)
 
-num1 = int(input("Enter the first number: "))
-num2 = int(input("Enter the second number: "))
-
-if num2 != 0:
-    print("Remainder:", result(num1, num2))
-else:
-    print("Modulo by zero is not allowed.")
-```
-
+x = int(input()) y = int(input()) result(x, y)
 ## Output
-```text
-Enter the first number: 21
-Enter the second number: 5
-Remainder: 1
-```
 
-## Program Screenshot
-![Modulo calculator program](Images/modulo_calculator_program.png)
 
 ## Output Screenshot
-![Modulo calculator output](Images/modulo_calculator_output.png)
+
 
 ## Result
 Thus, the modulo calculator was successfully implemented using a user-defined Python function.
