@@ -11,33 +11,12 @@ To check whether a number is a palindrome using a `while` loop.
 5. Compare `rev` with `num` and display whether the number is a palindrome.
 
 ## 🧾 Program
-```python
-num = int(input("Enter a number: "))
-temp = num
-rev = 0
+num = int(input()) temp = num rev = 0
 
-while temp > 0:
-    digit = temp % 10
-    rev = rev * 10 + digit
-    temp = temp // 10
+while temp > 0: rev = (10 * rev) + temp % 10 temp = temp // 10
 
-if num == rev:
-    print(num, "is a palindrome number.")
-else:
-    print(num, "is not a palindrome number.")
-```
-
+if rev == num: print("Palindrome") else: print("Not a palindrome")
 ## Output
-```text
-Enter a number: 121
-121 is a palindrome number.
-```
-
-## Program Screenshot
-![Palindrome checker program](Images/palindrome_checker_program.png)
-
-## Output Screenshot
-![Palindrome checker output](Images/palindrome_checker_output.png)
 
 ## Result
 Thus, the given number was successfully checked for a palindrome using a `while` loop.
